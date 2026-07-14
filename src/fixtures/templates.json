@@ -1,0 +1,30 @@
+[
+    {
+        "id": "temp-1",
+        "name": "Password Reset",
+        "category": "transactional",
+        "subject": "Reset your password",
+        "body": "Hello {{name}},\n\nClick {{resetLink}} to reset your password."
+    },
+    {
+        "id": "temp-2",
+        "name": "Order Confirmation",
+        "category": "transactional",
+        "subject": "Order {{orderId}} confirmed",
+        "body": "Hello {{name}},\n\nYour order {{orderId}} has been confirmed."
+    },
+    {
+        "id": "temp-3",
+        "name": "Monthly Newsletter",
+        "category": "marketing",
+        "subject": "What's New This Month?",
+        "body": "Hi {{name}},\n\nCheck out our latest updates."
+    },
+    {
+        "id": "temp-4",
+        "name": "Summer Sale",
+        "category": "marketing",
+        "subject": "Summer Sale 70% OFF",
+        "body": "Hi {{name}},\n\nCoupon: {{coupon}}"
+    }
+]

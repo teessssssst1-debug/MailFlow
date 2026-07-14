@@ -1,0 +1,80 @@
+{
+    "kpis": [
+        {
+            "id": "sent",
+            "title": "Emails Sent",
+            "value": "125,430",
+            "description": "Last 7 days"
+        },
+        {
+            "id": "delivery",
+            "title": "Delivery Rate",
+            "value": "98.6%",
+            "description": "Healthy"
+        },
+        {
+            "id": "open",
+            "title": "Open Rate",
+            "value": "57.4%",
+            "description": "Above Average"
+        },
+        {
+            "id": "bounce",
+            "title": "Bounce Rate",
+            "value": "1.2%",
+            "description": "Low"
+        }
+    ],
+    "pipeline": [
+        {
+            "status": "Queued",
+            "count": 254
+        },
+        {
+            "status": "Sent",
+            "count": 125430
+        },
+        {
+            "status": "Delivered",
+            "count": 123800
+        },
+        {
+            "status": "Opened",
+            "count": 70210
+        },
+        {
+            "status": "Clicked",
+            "count": 25281
+        }
+    ],
+    "volume": [
+        {
+            "day": "Mon",
+            "emails": 16000
+        },
+        {
+            "day": "Tue",
+            "emails": 21000
+        },
+        {
+            "day": "Wed",
+            "emails": 18000
+        },
+        {
+            "day": "Thu",
+            "emails": 24500
+        },
+        {
+            "day": "Fri",
+            "emails": 27000
+        },
+        {
+            "day": "Sat",
+            "emails": 14000
+        },
+        {
+            "day": "Sun",
+            "emails": 9800
+        }
+    ]
+}

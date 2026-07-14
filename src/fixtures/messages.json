@@ -1,0 +1,85 @@
+[
+    {
+        "id": "MSG-1001",
+        "recipient": {
+            "name": "John Doe",
+            "email": "john@example.com"
+        },
+        "subject": "Reset Password",
+        "category": "transactional",
+        "mode": "single",
+        "status": "Delivered",
+        "createdAt": "2026-07-13T10:15:00Z",
+        "events": [
+            {
+                "status": "Queued",
+                "time": "10:15 AM"
+            },
+            {
+                "status": "Sent",
+                "time": "10:15 AM"
+            },
+            {
+                "status": "Delivered",
+                "time": "10:16 AM"
+            }
+        ]
+    },
+    {
+        "id": "MSG-1002",
+        "recipient": {
+            "name": "Emma Watson",
+            "email": "emma@example.com"
+        },
+        "subject": "Summer Sale",
+        "category": "marketing",
+        "mode": "bulk",
+        "status": "Opened",
+        "createdAt": "2026-07-13T08:15:00Z",
+        "events": [
+            {
+                "status": "Queued",
+                "time": "08:15 AM"
+            },
+            {
+                "status": "Sent",
+                "time": "08:16 AM"
+            },
+            {
+                "status": "Delivered",
+                "time": "08:17 AM"
+            },
+            {
+                "status": "Opened",
+                "time": "08:20 AM"
+            }
+        ]
+    },
+    {
+        "id": "MSG-1003",
+        "recipient": {
+            "name": "Alex Johnson",
+            "email": "alex@example.com"
+        },
+        "subject": "Monthly Newsletter",
+        "category": "marketing",
+        "mode": "bulk",
+        "status": "Bounced",
+        "bounceReason": "Mailbox does not exist",
+        "createdAt": "2026-07-13T07:15:00Z",
+        "events": [
+            {
+                "status": "Queued",
+                "time": "07:15 AM"
+            },
+            {
+                "status": "Sent",
+                "time": "07:16 AM"
+            },
+            {
+                "status": "Bounced",
+                "time": "07:17 AM"
+            }
+        ]
+    }
+]
